@@ -12,19 +12,19 @@ It isn't perfect. It can still sound a bit robotic, and it gets some names wrong
 
 — ShunyaVoice
 
-Model files: [Hugging Face](https://huggingface.co/Shunya2003/ShunyaVoice-v1)
+Model files: [Hugging Face](https://huggingface.co/ShUnYA200/ShunyaVoice-v1)
 
 ## Listen
 
 | Voice | Line | |
 | :--- | :--- | :--- |
-| English, sad to happy | `[sad]` I thought we missed the last train... `[happy]` Wait, it is still on platform four! Let us run! | [play](https://huggingface.co/Shunya2003/ShunyaVoice-v1/blob/main/samples/en_female_emo.wav) |
-| Hindi, happy to calm | `[happy]` अरे वाह! आज तो बहुत अच्छी खबर मिली है। `[neutral]` चलो शाम को मिलकर जश्न मनाते हैं। | [play](https://huggingface.co/Shunya2003/ShunyaVoice-v1/blob/main/samples/hi_male_emo.wav) |
-| Marathi, happy to calm | `[happy]` अरे वा! ही बातमी ऐकून खूप आनंद झाला. `[neutral]` आज संध्याकाळी आपण नक्की भेटूया. | [play](https://huggingface.co/Shunya2003/ShunyaVoice-v1/blob/main/samples/mr_male_emo.wav) |
-| English, female | Honestly, I did not expect the meeting to run that long, so let us grab a quick coffee before we head back. | [play](https://huggingface.co/Shunya2003/ShunyaVoice-v1/blob/main/samples/en_female.wav) |
-| English, male | The same line, male voice. | [play](https://huggingface.co/Shunya2003/ShunyaVoice-v1/blob/main/samples/en_male.wav) |
-| Hindi, female | नमस्ते! आज मौसम बहुत अच्छा है, चलो बाहर घूमने चलते हैं। | [play](https://huggingface.co/Shunya2003/ShunyaVoice-v1/blob/main/samples/hi_female.wav) |
-| Marathi, female | नमस्कार! आज हवामान खूप छान आहे, चला बाहेर फिरायला जाऊया. | [play](https://huggingface.co/Shunya2003/ShunyaVoice-v1/blob/main/samples/mr_female.wav) |
+| English, sad to happy | `[sad]` I thought we missed the last train... `[happy]` Wait, it is still on platform four! Let us run! | [play](https://huggingface.co/ShUnYA200/ShunyaVoice-v1/blob/main/samples/en_female_emo.wav) |
+| Hindi, happy to calm | `[happy]` अरे वाह! आज तो बहुत अच्छी खबर मिली है। `[neutral]` चलो शाम को मिलकर जश्न मनाते हैं। | [play](https://huggingface.co/ShUnYA200/ShunyaVoice-v1/blob/main/samples/hi_male_emo.wav) |
+| Marathi, happy to calm | `[happy]` अरे वा! ही बातमी ऐकून खूप आनंद झाला. `[neutral]` आज संध्याकाळी आपण नक्की भेटूया. | [play](https://huggingface.co/ShUnYA200/ShunyaVoice-v1/blob/main/samples/mr_male_emo.wav) |
+| English, female | Honestly, I did not expect the meeting to run that long, so let us grab a quick coffee before we head back. | [play](https://huggingface.co/ShUnYA200/ShunyaVoice-v1/blob/main/samples/en_female.wav) |
+| English, male | The same line, male voice. | [play](https://huggingface.co/ShUnYA200/ShunyaVoice-v1/blob/main/samples/en_male.wav) |
+| Hindi, female | नमस्ते! आज मौसम बहुत अच्छा है, चलो बाहर घूमने चलते हैं। | [play](https://huggingface.co/ShUnYA200/ShunyaVoice-v1/blob/main/samples/hi_female.wav) |
+| Marathi, female | नमस्कार! आज हवामान खूप छान आहे, चला बाहेर फिरायला जाऊया. | [play](https://huggingface.co/ShUnYA200/ShunyaVoice-v1/blob/main/samples/mr_female.wav) |
 
 ## Try it
 
@@ -39,7 +39,7 @@ pip install -r requirements.txt
 python3 shunya.py "[happy] अरे वाह! आज तो बहुत अच्छी खबर मिली है।" --lang hi --voice male --out hello.wav
 ```
 
-The model files download from [Hugging Face](https://huggingface.co/Shunya2003/ShunyaVoice-v1) the first time you run it. `--lang` is `hi`, `mr` or `en`, `--voice` is `female` or `male`, and `--fast` is quicker but can sound a little rougher.
+The model files download from [Hugging Face](https://huggingface.co/ShUnYA200/ShunyaVoice-v1) the first time you run it. `--lang` is `hi`, `mr` or `en`, `--voice` is `female` or `male`, and `--fast` is quicker but can sound a little rougher.
 
 From Python:
 

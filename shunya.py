@@ -46,7 +46,7 @@ def brighten(x, points, amount):
 
 
 class Shunya:
-    def __init__(self, folder=HERE, english="wider", device="cpu", hf_repo="Shunya2003/ShunyaVoice-v1"):
+    def __init__(self, folder=HERE, english="wider", device="cpu", hf_repo="ShUnYA200/ShunyaVoice-v1"):
         p = lambda n: os.path.join(folder, n)
         if hf_repo and not os.path.exists(p("voice.pt")):
             from huggingface_hub import hf_hub_download
