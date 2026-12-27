@@ -1,0 +1,6 @@
+torch
+numpy
+scipy
+cmudict
+num2words
+huggingface_hub

@@ -1,0 +1,70 @@
+{
+  "hi_female": {
+    "speaker": "rasa_hi_Female",
+    "gender": 0,
+    "spk_id": 1024,
+    "src_id": 5,
+    "lang": "hi",
+    "med_f0": 211.3,
+    "depth": 0.664
+  },
+  "hi_male": {
+    "speaker": "rasa_hi_Male",
+    "gender": 1,
+    "spk_id": 1025,
+    "src_id": 5,
+    "lang": "hi",
+    "med_f0": 153.3,
+    "depth": 0.3799
+  },
+  "mr_female": {
+    "speaker": "rasa_mr_Female",
+    "gender": 0,
+    "spk_id": 1026,
+    "src_id": 6,
+    "lang": "mr",
+    "med_f0": 255.2,
+    "depth": -0.664
+  },
+  "mr_male": {
+    "speaker": "rasa_mr_Male",
+    "gender": 1,
+    "spk_id": 1027,
+    "src_id": 6,
+    "lang": "mr",
+    "med_f0": 156.2,
+    "depth": -0.3799
+  },
+  "female": {
+    "speaker": "hifi_92",
+    "gender": 0,
+    "spk_id": 531,
+    "med_f0": 204.8,
+    "depth": -0.4726
+  },
+  "male": {
+    "speaker": "en_male_528",
+    "gender": 1,
+    "spk_id": 528,
+    "med_f0": 120.0,
+    "depth": -0.25
+  },
+  "en_in_female": {
+    "speaker": "svarah_13",
+    "gender": 0,
+    "spk_id": 1109,
+    "src_id": 7,
+    "lang": "en_in",
+    "med_f0": 184.3,
+    "depth": 0.0467
+  },
+  "en_in_male": {
+    "speaker": "svarah_141",
+    "gender": 1,
+    "spk_id": 1122,
+    "src_id": 7,
+    "lang": "en_in",
+    "med_f0": 150.6,
+    "depth": 0.7194
+  }
+}
